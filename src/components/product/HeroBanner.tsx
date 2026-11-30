@@ -33,6 +33,7 @@ export function HeroBanner() {
             alt="Natural vegan skincare bottles and botanicals"
             width={600}
             height={450}
+            crossOrigin="anonymous"
             fetchPriority="high"
             className="w-full max-w-md aspect-4/3 object-cover object-center rounded-xs border border-white/20"
           />

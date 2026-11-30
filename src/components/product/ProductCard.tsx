@@ -62,6 +62,7 @@ export function ProductCard({ product }: ProductCardProps) {
             loading="lazy"
             width={300}
             height={300}
+            crossOrigin="anonymous"
             className="w-full aspect-square object-cover bg-white"
           />
         </div>

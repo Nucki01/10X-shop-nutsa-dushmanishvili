@@ -93,6 +93,7 @@ export function OrdersPage() {
                           loading="lazy"
                           width={48}
                           height={48}
+                          crossOrigin="anonymous"
                           className="w-12 h-12 object-cover border border-stone-200 bg-velvety-mist/40"
                         />
                         <div>

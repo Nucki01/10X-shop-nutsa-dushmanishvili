@@ -160,6 +160,7 @@ export function ProfilePage() {
                             loading="lazy"
                             width={40}
                             height={40}
+                            crossOrigin="anonymous"
                             className="w-10 h-10 object-cover border border-stone-200"
                           />
                           <div>

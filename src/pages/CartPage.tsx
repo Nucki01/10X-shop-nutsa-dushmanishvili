@@ -94,6 +94,7 @@ export function CartPage() {
                     <img
                       src={item.thumbnail}
                       alt={item.title}
+                      crossOrigin="anonymous"
                       className="w-20 h-20 object-cover bg-white"
                     />
                   </div>

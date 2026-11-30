@@ -143,6 +143,7 @@ export function ProductPage() {
             <img
               src={activeImage}
               alt={product.title}
+              crossOrigin="anonymous"
               className="w-full max-w-xs sm:max-w-sm h-72 object-contain bg-white p-2"
             />
           </div>
@@ -165,6 +166,7 @@ export function ProductPage() {
                     <img
                       src={imgUrl}
                       alt={`${product.title} preview ${index + 1}`}
+                      crossOrigin="anonymous"
                       className="w-16 h-16 object-cover"
                     />
                   </button>
