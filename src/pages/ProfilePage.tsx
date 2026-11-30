@@ -20,7 +20,7 @@ export function ProfilePage() {
   }
 
   return (
-    <section className="max-w-4xl mx-auto space-y-8">
+    <section className="space-y-8">
       <div className="border-b border-stone-200 pb-4 flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="text-xs uppercase tracking-widest text-velvety-sage">

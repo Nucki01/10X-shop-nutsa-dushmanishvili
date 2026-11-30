@@ -12,7 +12,7 @@ export function HeroBanner() {
           <h1 className="font-serif text-3xl sm:text-5xl leading-tight">
             Let nature take care of your body and soul
           </h1>
-          <p className="text-sm text-white/90 max-w-md leading-relaxed">
+          <p className="text-sm text-white/90 max-w-xl leading-relaxed">
             Discover gentle skincare, clean beauty, and botanical fragrances
             crafted for healthy, radiant skin.
           </p>
@@ -27,7 +27,7 @@ export function HeroBanner() {
         </div>
 
         {/* Featured Botanical Skincare Visual (aspect-4/3 keeps constant proportions across all screen sizes) */}
-        <div className="flex justify-center">
+        <div className="flex justify-center md:justify-end">
           <img
             src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=720&q=75&fm=webp"
             alt="Natural vegan skincare bottles and botanicals"
@@ -35,7 +35,7 @@ export function HeroBanner() {
             height={450}
             crossOrigin="anonymous"
             fetchPriority="high"
-            className="w-full max-w-md aspect-4/3 object-cover object-center rounded-xs border border-white/20"
+            className="w-full max-w-xl aspect-4/3 object-cover object-center rounded-xs border border-white/20"
           />
         </div>
       </div>
