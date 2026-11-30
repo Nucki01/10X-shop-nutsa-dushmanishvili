@@ -3,7 +3,7 @@ import { useAuth } from '../context/AuthContext'
 import { discountedPrice, formatDate, formatPrice } from '../utils/format'
 import { loadOrders } from '../utils/storage'
 
-// P7 — User Profile Page (/profile) [PRD FULL Requirement P7]
+// User Profile Page (/profile)
 // Protected route showing logged-in user details, order summary stats, connected Order History, and Log out button.
 export function ProfilePage() {
   const { user, logout } = useAuth()

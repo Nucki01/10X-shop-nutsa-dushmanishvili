@@ -1,6 +1,5 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react'
 
-// Props and State types for ErrorBoundary
 interface ErrorBoundaryProps {
   children: ReactNode
 }
@@ -9,11 +8,7 @@ interface ErrorBoundaryState {
   hasError: boolean
 }
 
-// ErrorBoundary Component (PRD Requirement O2 & P0.6)
-// In React, an Error Boundary must be a class component that implements
-// `static getDerivedStateFromError` and `componentDidCatch`.
-// If any child component throws an unexpected error during rendering, this component catches it
-// and displays "Something went wrong." + a "Reload" button instead of a blank screen.
+// Catches unexpected runtime rendering errors and displays a recovery screen.
 export class ErrorBoundary extends Component<
   ErrorBoundaryProps,
   ErrorBoundaryState
@@ -23,12 +18,10 @@ export class ErrorBoundary extends Component<
     this.state = { hasError: false }
   }
 
-  // Updates state so the next render shows the fallback UI
   static getDerivedStateFromError(): ErrorBoundaryState {
     return { hasError: true }
   }
 
-  // Logs error details when an error is caught
   componentDidCatch(error: Error, errorInfo: ErrorInfo) {
     console.error('ErrorBoundary caught an error:', error, errorInfo)
   }

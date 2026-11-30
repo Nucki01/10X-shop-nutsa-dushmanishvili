@@ -1,22 +1,18 @@
-// Props for Pagination component (PRD Section P2.7)
 interface PaginationProps {
   page: number
   totalPages: number
   onChange: (newPage: number) => void
 }
 
-// Simple Pagination Component (renders ‹ 1 2 3 › at the bottom of the Catalog page)
 export function Pagination({ page, totalPages, onChange }: PaginationProps) {
   if (totalPages <= 1) {
     return null
   }
 
-  // Create an array of page numbers: [1, 2, ..., totalPages]
   const pages = Array.from({ length: totalPages }, (_, index) => index + 1)
 
   return (
     <div className="flex items-center justify-center gap-2 pt-4">
-      {/* Previous Page Button (‹) */}
       <button
         type="button"
         onClick={() => onChange(page - 1)}
@@ -26,7 +22,6 @@ export function Pagination({ page, totalPages, onChange }: PaginationProps) {
         ‹ Prev
       </button>
 
-      {/* Page Number Buttons */}
       {pages.map((pageNumber) => {
         const isActive = pageNumber === page
         return (
@@ -45,7 +40,6 @@ export function Pagination({ page, totalPages, onChange }: PaginationProps) {
         )
       })}
 
-      {/* Next Page Button (›) */}
       <button
         type="button"
         onClick={() => onChange(page + 1)}

@@ -17,7 +17,7 @@ import {
 } from '../utils/storage'
 import { useAuth } from './AuthContext'
 
-// What CartContext shares with the rest of the app (CORE Step 12 + FULL Promo Code + Per-User Cart Persistence)
+// Shopping Cart Context with Promo Code & Per-User Cart Persistence
 interface CartContextType {
   items: CartItem[]
   totalItems: number
@@ -187,7 +187,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
     })
   }
 
-  // 4. Apply promo code "10X10" (case-insensitive) for a 10% discount [FULL]
+  // 4. Apply promo code "10X10" (case-insensitive) for a 10% discount
   function applyPromoCode(code: string): boolean {
     if (code.trim().toUpperCase() === '10X10') {
       setPromoCode('10X10')

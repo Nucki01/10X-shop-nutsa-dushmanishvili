@@ -20,16 +20,14 @@ const VALID_SORTS: SortOption[] = [
   'title-asc',
 ]
 
-// P2 — Catalog Page (/) [CORE + FULL Search, Category Filter, Sorting, Pagination & URL Search Params]
+// Main Catalog Page (/) — Search, Category Filter, Sorting, Pagination & URL Search Params
 export function CatalogPage() {
   const [searchParams, setSearchParams] = useSearchParams()
 
-  // 1. API Data, Loading & Error State (PRD Requirement A1.6 & P2.1)
   const [products, setProducts] = useState<Product[]>([])
   const [loading, setLoading] = useState<boolean>(true)
   const [error, setError] = useState<string | null>(null)
 
-  // 2. Initialize Filter, Sort & Page State from URL Search Params (PRD P2.8 FULL)
   const [selectedCategory, setSelectedCategory] = useState<string>(
     () => searchParams.get('category') || 'All'
   )
@@ -45,7 +43,6 @@ export function CatalogPage() {
     return !Number.isNaN(rawPage) && rawPage >= 1 ? rawPage : 1
   })
 
-  // 3. Debounce the search query by 400ms (PRD P2.4)
   const debouncedSearch = useDebounce(searchQuery, 400)
 
   // 4. Load 36 vegan beauty products from DummyJSON API
@@ -75,7 +72,7 @@ export function CatalogPage() {
     void loadProducts()
   }, [])
 
-  // Sync URL query parameters whenever category, debounced search, sort, or page changes (PRD P2.8 FULL)
+  // Sync URL query parameters whenever category, debounced search, sort, or page changes
   useEffect(() => {
     const nextParams = new URLSearchParams()
     if (selectedCategory !== 'All') {
@@ -128,7 +125,7 @@ export function CatalogPage() {
     return matchesCategory && matchesSearch
   })
 
-  // 6. Sort a copy of the filtered products array (PRD P2.6)
+  // Sort a copy of the filtered products array
   const sortedProducts = [...filteredProducts].sort((a, b) => {
     if (sortBy === 'price-asc') return a.price - b.price
     if (sortBy === 'price-desc') return b.price - a.price
@@ -137,7 +134,7 @@ export function CatalogPage() {
     return 0
   })
 
-  // 7. Paginate: show 12 products per page (PRD P2.7)
+  // Paginate: show 12 products per page
   const totalPages = Math.ceil(sortedProducts.length / ITEMS_PER_PAGE)
   const safePage = totalPages > 0 ? Math.min(currentPage, totalPages) : 1
   const startIndex = (safePage - 1) * ITEMS_PER_PAGE
@@ -158,7 +155,6 @@ export function CatalogPage() {
     }, 0)
   }
 
-  // Reset all filters when clicking "Clear filters" (PRD P2.3)
   function handleClearFilters() {
     setSelectedCategory('All')
     setSearchQuery('')
@@ -245,7 +241,7 @@ export function CatalogPage() {
         <div className="space-y-6">
           <ProductGrid products={paginatedProducts} />
 
-          {/* Bottom Pagination Bar + Showing X–Y of Z text (PRD P2.1 & P2.7) */}
+          {/* Bottom Pagination Bar */}
           <div className="space-y-2 text-center">
             <Pagination
               page={safePage}

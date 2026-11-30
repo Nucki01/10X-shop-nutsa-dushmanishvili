@@ -3,8 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import { discountedPrice, formatPrice } from '../utils/format'
 
-// P4 — Shopping Cart Page (/cart) [CORE Step 13 + FULL Promo Code 10X10]
-// Styled with Velvety @theme tokens (font-serif, bg-velvety-mist, bg-velvety-green).
+// Shopping Cart Page (/cart)
 export function CartPage() {
   const {
     items,
@@ -36,7 +35,7 @@ export function CartPage() {
     }
   }
 
-  // 1. Empty Cart State (PRD P4.1)
+  // Empty Cart State
   if (items.length === 0) {
     return (
       <section className="space-y-4">
@@ -160,7 +159,7 @@ export function CartPage() {
         <div className="bg-white border border-stone-200 p-6 h-fit space-y-4">
           <h2 className="font-serif text-xl text-velvety-ink">Order Summary</h2>
 
-          {/* Promo Code Form (PRD P4.4 — code "10X10" gives 10% off) */}
+          {/* Promo Code Form (code "10X10" gives 10% off) */}
           {!promoCode ? (
             <form onSubmit={handleApplyPromo} className="space-y-1.5">
               <label

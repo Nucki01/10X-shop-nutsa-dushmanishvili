@@ -3,14 +3,11 @@ import type { Product, ProductsResponse } from '../types/product'
 
 const BASE_URL = 'https://dummyjson.com'
 
-// Category buttons for our Velvety Vegan & Cruelty-Free catalog
 export const BEAUTY_CATEGORIES = CATEGORIES.map((cat) => ({
   slug: cat,
   label: cat,
 }))
 
-// Merge DummyJSON API response fields (such as live API reviews) with our
-// aesthetic Velvety 100% Vegan & Cruelty-Free product visuals and descriptions.
 function mergeWithAestheticProduct(
   apiProduct: Product,
   aestheticProduct: Product
@@ -22,8 +19,6 @@ function mergeWithAestheticProduct(
   }
 }
 
-// Fetch products from DummyJSON API (Requirement A1.6) and map them to our
-// 36 aesthetic Vegan & Cruelty-Free products in mixed category row order.
 export async function fetchCatalogProducts(): Promise<Product[]> {
   const response = await fetch(`${BASE_URL}/products?limit=36`)
   if (!response.ok) {
@@ -41,8 +36,6 @@ export async function fetchCatalogProducts(): Promise<Product[]> {
   })
 }
 
-// Fetch a single product by ID from DummyJSON (GET /products/:id)
-// and merge with our aesthetic Vegan & Cruelty-Free catalog item.
 export async function fetchProductById(id: number): Promise<Product | null> {
   const aestheticItem = DM_PRODUCTS.find((item) => item.id === id)
   if (!aestheticItem) {
@@ -60,7 +53,6 @@ export async function fetchProductById(id: number): Promise<Product | null> {
   return mergeWithAestheticProduct(apiProduct, aestheticItem)
 }
 
-// Fetch related products in the same category via DummyJSON API
 export async function fetchProductsByCategory(
   category: string
 ): Promise<Product[]> {

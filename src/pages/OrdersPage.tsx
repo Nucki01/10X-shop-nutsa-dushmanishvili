@@ -3,7 +3,7 @@ import { useAuth } from '../context/AuthContext'
 import { discountedPrice, formatDate, formatPrice } from '../utils/format'
 import { loadOrders } from '../utils/storage'
 
-// P6 — Orders History Page (/orders) [PRD FULL Requirement P6]
+// Orders History Page (/orders)
 // Protected route showing past orders saved in localStorage (`shop_orders`) for the logged-in user.
 export function OrdersPage() {
   const { user } = useAuth()
@@ -26,7 +26,7 @@ export function OrdersPage() {
         </Link>
       </div>
 
-      {/* Empty Orders State (exact PRD P6 texts: "You have no orders yet." + "Start shopping") */}
+      {/* Empty Orders State */}
       {orders.length === 0 ? (
         <div className="bg-white border border-stone-200 p-10 text-center space-y-4">
           <p className="text-stone-600">You have no orders yet.</p>

@@ -3,7 +3,6 @@ import { Routes, Route } from 'react-router-dom'
 import { Layout } from '../components/layout/Layout'
 import { ProtectedRoute } from './ProtectedRoute'
 
-// Route-level code splitting with React.lazy (PRD Section O1 FULL)
 const CatalogPage = lazy(() =>
   import('../pages/CatalogPage').then((m) => ({ default: m.CatalogPage }))
 )
@@ -32,9 +31,6 @@ const NotFoundPage = lazy(() =>
   import('../pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
 )
 
-// Application Route Map (PRD Section A1.2, P0.1, P0.2, P6, P7 & O1)
-// - Public routes: /, /login, /register, /products/:id, /cart, *
-// - Protected routes: /checkout, /orders, /profile (wrapped in <ProtectedRoute>)
 export function AppRoutes() {
   return (
     <Suspense

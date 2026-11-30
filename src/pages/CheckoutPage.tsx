@@ -11,8 +11,7 @@ import {
 import { discountedPrice, formatPrice } from '../utils/format'
 import { saveOrder } from '../utils/storage'
 
-// P5 — Checkout Page (/checkout) [CORE Steps 14 & 15]
-// Styled with Velvety @theme tokens (font-serif, bg-velvety-green).
+// Checkout Page (/checkout)
 export function CheckoutPage() {
   const { user } = useAuth()
   const {
@@ -38,7 +37,7 @@ export function CheckoutPage() {
   const [placedOrderTotal, setPlacedOrderTotal] = useState<number | null>(null)
   const [placedOrderId, setPlacedOrderId] = useState<string>('')
 
-  // 3. If the order was just placed, show the "Thank you!" confirmation screen (PRD Step 15)
+  // If the order was just placed, show the confirmation screen
   if (placedOrderTotal !== null) {
     return (
       <OrderConfirmation
@@ -49,7 +48,7 @@ export function CheckoutPage() {
     )
   }
 
-  // 4. If the user opens /checkout with an empty cart, show a message and link back to /cart (PRD P5.1)
+  // If the user opens /checkout with an empty cart, show a message and link back to /cart
   if (items.length === 0) {
     return (
       <section className="space-y-4">

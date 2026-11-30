@@ -4,7 +4,6 @@ import { useAuth } from '../../context/AuthContext'
 import { useCart } from '../../context/CartContext'
 import { useTheme } from '../../context/ThemeContext'
 
-// Shared Header Component (PRD P0.3 — 10X Shop logo, Catalog, Cart + badge hidden at 0, Orders, Profile, Theme toggle, Log in/Log out)
 export function Header() {
   const { user, logout } = useAuth()
   const { totalItems } = useCart()
@@ -19,7 +18,6 @@ export function Header() {
   return (
     <header className="bg-velvety-green text-white border-b border-white/10 transition-colors">
       <Container className="py-5 flex flex-wrap items-center justify-between gap-4">
-        {/* Brand Logo in Velvety serif style with lining-nums so "10" matches "X" height */}
         <Link to="/" className="flex flex-col">
           <span className="font-serif lining-nums text-2xl tracking-widest uppercase">
             10X Shop
@@ -29,7 +27,6 @@ export function Header() {
           </span>
         </Link>
 
-        {/* Minimalist Uppercase Navigation Links + Theme Toggle */}
         <nav className="flex flex-wrap items-center gap-5 text-xs tracking-wider uppercase font-medium">
           <NavLink
             to="/"
@@ -43,7 +40,6 @@ export function Header() {
             Catalog
           </NavLink>
 
-          {/* Cart link with live item count badge (hidden when totalItems === 0 per PRD P0.3) */}
           <NavLink
             to="/cart"
             className={({ isActive }) =>
@@ -62,7 +58,6 @@ export function Header() {
             )}
           </NavLink>
 
-          {/* Orders & Profile links (PRD FULL P6 & P7) */}
           {user.isLoggedIn && (
             <>
               <NavLink
@@ -88,7 +83,6 @@ export function Header() {
             </>
           )}
 
-          {/* Dark / Light Mode Toggle Button (PRD Tailwind CSS FULL) */}
           <button
             type="button"
             onClick={toggleTheme}
@@ -98,7 +92,6 @@ export function Header() {
             {theme === 'dark' ? '☀ Light' : '☾ Dark'}
           </button>
 
-          {/* Show Username + Log out if logged in, otherwise show Log in */}
           {user.isLoggedIn ? (
             <div className="flex items-center gap-3">
               <Link

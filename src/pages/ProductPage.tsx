@@ -8,13 +8,13 @@ import { fetchProductById } from '../utils/api'
 import { discountedPrice, formatPrice } from '../utils/format'
 import { NotFoundPage } from './NotFoundPage'
 
-// Complementary botanical detail photos so every product has a 3-thumbnail gallery switcher (PRD P3.3 FULL)
+// Complementary botanical detail photos for the product image gallery switcher
 const BOTANICAL_GALLERY_EXTRAS = [
   'https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=800&q=80',
   'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80',
 ]
 
-// P3 — Product Details Page (/products/:id) [CORE + FULL Image Gallery, Reviews & Related Products]
+// Product Details Page (/products/:id)
 export function ProductPage() {
   const { id } = useParams<{ id: string }>()
   const { addItem } = useCart()
@@ -30,7 +30,7 @@ export function ProductPage() {
   const [quantity, setQuantity] = useState(1)
   const [addedMessage, setAddedMessage] = useState(false)
 
-  // Fetch product by ID from DummyJSON whenever URL `:id` changes (PRD Section P3.2)
+  // Fetch product by ID whenever the URL `:id` parameter changes
   useEffect(() => {
     window.scrollTo(0, 0)
     const numericId = Number(id)
@@ -107,7 +107,7 @@ export function ProductPage() {
   ).slice(0, 3)
   const activeImage = galleryImages[selectedImageIndex] || galleryImages[0]
 
-  // Determine stock badge text and color (PRD Section P3.3)
+  // Determine stock badge text and color
   let stockText = 'In stock'
   let stockColor = 'text-velvety-green bg-velvety-mist'
   if (product.stock === 0) {
@@ -135,7 +135,7 @@ export function ProductPage() {
 
       {/* Main Product Details Card */}
       <div className="bg-white border border-stone-200 p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-        {/* Left Column: Main Image + Clickable Thumbnail Gallery (PRD P3.3 FULL) */}
+        {/* Left Column: Main Image + Clickable Thumbnail Gallery */}
         <div className="space-y-3">
           <div className="bg-velvety-mist/60 p-6 flex items-center justify-center">
             <img

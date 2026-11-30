@@ -1,6 +1,3 @@
-// src/types/product.ts
-// TypeScript types for products and customer reviews (CORE Step 3 & FULL P3.4).
-
 export interface Review {
   rating: number
   comment: string
@@ -23,7 +20,6 @@ export interface Product {
   reviews?: Review[]
 }
 
-// Type for the API response when fetching a list of products (GET /products)
 export interface ProductsResponse {
   products: Product[]
   total: number

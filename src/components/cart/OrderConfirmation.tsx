@@ -2,15 +2,12 @@ import { Link } from 'react-router-dom'
 import type { ShippingInfo } from '../../types/order'
 import { formatPrice } from '../../utils/format'
 
-// Props passed from CheckoutPage after a valid order is submitted
 interface OrderConfirmationProps {
   orderId?: string
   shipping: ShippingInfo
   total: number
 }
 
-// OrderConfirmation Component (PRD Step 15 & Section P5.3)
-// Styled with Velvety @theme tokens (font-serif, bg-velvety-mist, bg-velvety-green).
 export function OrderConfirmation({
   orderId,
   shipping,

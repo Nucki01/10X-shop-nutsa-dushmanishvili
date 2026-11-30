@@ -1,10 +1,5 @@
 import { Link } from 'react-router-dom'
 
-// 404 Not Found Page (PRD Requirement P0.1)
-// Exact required texts from PRD:
-// - Heading: "Page not found"
-// - Message: "The page you are looking for does not exist."
-// - Link: "Go to catalog" -> "/"
 export function NotFoundPage() {
   return (
     <section className="bg-white border border-stone-200 p-10 text-center max-w-lg mx-auto my-8 space-y-3">

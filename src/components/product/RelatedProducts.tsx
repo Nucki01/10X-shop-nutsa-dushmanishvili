@@ -7,8 +7,6 @@ interface RelatedProductsProps {
   currentProduct: Product
 }
 
-// RelatedProducts Component (PRD FULL Requirement P3.5)
-// Fetches other products from the same DummyJSON category and renders them using ProductGrid.
 export function RelatedProducts({ currentProduct }: RelatedProductsProps) {
   const [related, setRelated] = useState<Product[]>([])
 
@@ -25,7 +23,7 @@ export function RelatedProducts({ currentProduct }: RelatedProductsProps) {
       }
     }
 
-    loadRelated()
+    void loadRelated()
   }, [currentProduct.id, currentProduct.category])
 
   if (related.length === 0) {

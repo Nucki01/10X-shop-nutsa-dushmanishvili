@@ -2,8 +2,7 @@ import type { CartItem } from '../types/cart'
 import type { Order } from '../types/order'
 import type { RegisteredUser } from '../types/user'
 
-// StorageService OOP Class (PRD Section T3 FULL)
-// Wraps localStorage get, set, and remove operations with generics <T> and try/catch safety.
+// Generic localStorage service with JSON parsing and error safety.
 export class StorageService {
   static get<T>(key: string, fallback: T): T {
     try {
@@ -32,7 +31,6 @@ export class StorageService {
   }
 }
 
-// Type Guard for validating CartItem objects loaded from localStorage (PRD Section T2 FULL)
 export function isValidCartItem(value: unknown): value is CartItem {
   if (typeof value !== 'object' || value === null) return false
   const item = value as Record<string, unknown>
@@ -45,12 +43,8 @@ export function isValidCartItem(value: unknown): value is CartItem {
   )
 }
 
-// ---------------------------------------------------------------------------
-// Registered Users Storage (`shop_users`)
-// ---------------------------------------------------------------------------
 const USERS_STORAGE_KEY = 'shop_users'
 
-// Default pre-seeded demo account so PRD test credentials (`emilys` / `emilyspass`) work immediately
 const DEFAULT_DEMO_USERS: RegisteredUser[] = [
   {
     username: 'emilys',
@@ -84,9 +78,6 @@ export function saveRegisteredUser(newUser: RegisteredUser): RegisteredUser[] {
   return updated
 }
 
-// ---------------------------------------------------------------------------
-// Per-User Cart Storage (`shop_cart_user_<username>` vs `shop_cart_guest`)
-// ---------------------------------------------------------------------------
 export function getUserCartKey(username: string): string {
   return `shop_cart_user_${username.trim().toLowerCase()}`
 }
@@ -100,9 +91,6 @@ export function saveUserCart(username: string, items: CartItem[]): void {
   StorageService.set<CartItem[]>(getUserCartKey(username), items)
 }
 
-// ---------------------------------------------------------------------------
-// Per-User Orders Storage (`shop_orders`)
-// ---------------------------------------------------------------------------
 const ORDERS_STORAGE_KEY = 'shop_orders'
 
 export function loadOrders(username?: string): Order[] {

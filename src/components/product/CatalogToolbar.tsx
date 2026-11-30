@@ -1,4 +1,3 @@
-// Props for CatalogToolbar (PRD Section P2.1, P2.4, P2.6)
 export type SortOption =
   | ''
   | 'price-asc'
@@ -14,8 +13,7 @@ interface CatalogToolbarProps {
   resultCount: number
 }
 
-// CatalogToolbar Component
-// Renders the Search input, Sort dropdown (5 required PRD options), and product count.
+// Search input, sort selector, and active product count bar for the catalog.
 export function CatalogToolbar({
   searchQuery,
   onSearchChange,
@@ -25,7 +23,6 @@ export function CatalogToolbar({
 }: CatalogToolbarProps) {
   return (
     <div className="bg-white border border-stone-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-      {/* ① Search Input */}
       <div className="flex-1 max-w-md">
         <label htmlFor="catalog-search" className="sr-only">
           Search products
@@ -40,7 +37,6 @@ export function CatalogToolbar({
         />
       </div>
 
-      {/* ③ Sort Dropdown & Result Count (PRD Section P2.6) */}
       <div className="flex flex-wrap items-center justify-between sm:justify-end gap-4">
         <span className="text-xs uppercase tracking-wider text-stone-500">
           Showing {resultCount} {resultCount === 1 ? 'product' : 'products'}

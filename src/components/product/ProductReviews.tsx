@@ -7,7 +7,6 @@ interface ProductReviewsProps {
   apiReviews?: Review[]
 }
 
-// Helper to load saved reviews for a specific productId from localStorage (shop_reviews)
 function loadProductReviews(
   productId: number,
   apiReviews: Review[] = []
@@ -28,8 +27,6 @@ function loadProductReviews(
   }
 }
 
-// ProductReviews Component (PRD FULL Requirement P3.4)
-// Displays customer reviews (from DummyJSON + localStorage) and a controlled form to add a new review.
 export function ProductReviews({
   productId,
   apiReviews = [],
@@ -49,7 +46,6 @@ export function ProductReviews({
     setRatingError('')
     setCommentError('')
 
-    // Validate Rating & Comment (exact PRD P3.4 error messages)
     let hasError = false
     if (rating < 1 || rating > 5) {
       setRatingError('Please select a rating')
@@ -68,7 +64,6 @@ export function ProductReviews({
       reviewerName: user.isLoggedIn ? user.username : 'Guest',
     }
 
-    // Save to localStorage under shop_reviews[productId]
     try {
       const raw = localStorage.getItem('shop_reviews')
       const allReviews = raw ? (JSON.parse(raw) as Record<number, Review[]>) : {}
@@ -90,7 +85,6 @@ export function ProductReviews({
         Customer Reviews ({reviews.length})
       </h2>
 
-      {/* List of Reviews */}
       <div className="space-y-4">
         {reviews.map((review, index) => (
           <div
@@ -111,7 +105,6 @@ export function ProductReviews({
         ))}
       </div>
 
-      {/* Controlled Form to Add a Review */}
       <form onSubmit={handleSubmit} className="space-y-4 pt-2">
         <h3 className="font-serif text-lg text-velvety-ink">Write a review</h3>
 

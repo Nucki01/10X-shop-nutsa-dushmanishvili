@@ -4,8 +4,7 @@ import { Header } from './Header'
 import { Footer } from './Footer'
 import { Container } from '../ui/Container'
 
-// Shared Layout Component (supports both Light and Dark Velvety themes)
-// Also scrolls to the top whenever the route pathname changes (PRD P0.1).
+// Shared application layout with automatic scroll-to-top on route change.
 export function Layout() {
   const { pathname } = useLocation()
 

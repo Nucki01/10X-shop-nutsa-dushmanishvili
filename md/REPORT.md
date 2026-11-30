@@ -1,50 +1,27 @@
-# Project Report (REPORT.md)
+# Project Summary Report
 
-**Student:** Nutsa Dushmanishvili  
+**Author:** Nutsa Dushmanishvili  
 **Project:** 10X Shop  
-**Repository:** [https://github.com/Nucki01/10X-shop-nutsa-dushmanishvili]
-**youtube demo video link:** [https://www.youtube.com/watch?v=j1jrfNu8lKU]  no audio
----
-
-## What I Planned vs. What I Built
-
-I started by building all the **CORE** requirements first so the main store flow worked from start to finish. After that, I added the **Velvety** design and several **FULL** features.
-
-| Module | What Was Done | Level | Status |
-| :--- | :--- | :---: | :---: |
-| **React** | Functional components, `props`, `props.children` (`Container`), `.map()` with `key` | CORE | ✅ Done |
-| **React** | React Router pages (`/`, `/login`, `/products/:id`, `/cart`, `/checkout`, `*`) inside one `Layout` | CORE | ✅ Done |
-| **React** | `AuthContext` (`login` / `logout`), controlled `/login` form, and `ProtectedRoute` for `/checkout` | CORE | ✅ Done |
-| **React** | `CartContext` with immutable `.map()` / `.filter()` updates and `localStorage` (`shop_cart`) | CORE | ✅ Done |
-| **React** | Controlled `/checkout` form (`Full name`, `Email`, `Address`, `City`) and Order Confirmation | CORE | ✅ Done |
-| **React** | Search with `useDebounce`, Category filter, 5-option Sort, Pagination, `useSearchParams`, Image Gallery, Reviews, Related Products, Promo code `10X10`, Protected `/orders` & `/profile` pages | FULL | ✅ Done |
-| **TypeScript** | `"strict": true`, `0` errors in `npm run typecheck`, zero `any`, all types in `src/types/` | CORE | ✅ Done |
-| **TypeScript** | `AsyncState<T>` discriminated union, `Pick` utility type (`OrderItem`), `isValidCartItem` type guard, `StorageService` OOP class | FULL | ✅ Done |
-| **Tailwind CSS** | Tailwind CSS v4 (`@import "tailwindcss"`), responsive grid (`375px` to desktop), `hover:` / `focus:` / `disabled:` | CORE | ✅ Done |
-| **Tailwind CSS** | Custom `@theme` colors & fonts + Light / Dark Mode toggle (`ThemeContext`) | FULL | ✅ Done |
-| **Optimization** | No horizontal scroll on `375px`, `loading="lazy"`, `ErrorBoundary`, `DEBUG-LOG.md`, `COMPATIBILITY.md` | CORE | ✅ Done |
-| **Optimization** | Route-level code splitting with `React.lazy` and `<Suspense>` in `AppRoutes.tsx` | FULL | ✅ Done |
-| **Process** | `PLAN.md`, `README.md`, `REPORT.md`, `vercel.json`, and step-by-step Git commits | CORE | ✅ Done |
+**Repository:** [https://github.com/Nucki01/10X-shop-nutsa-dushmanishvili](https://github.com/Nucki01/10X-shop-nutsa-dushmanishvili)  
+**Live Demo:** [https://10-x-shop-nutsa-dushmanishvili.vercel.app/](https://10-x-shop-nutsa-dushmanishvili.vercel.app/)
 
 ---
 
-## Project Numbers & Checks
+## Implemented Modules
+
+| Area | Highlights | Status |
+| :--- | :--- | :---: |
+| **Catalog & Discovery** | 36 vegan products, `useDebounce` search (`400ms`), category filter, 5-option sort, 12-per-page pagination, `useSearchParams` URL sync | ✅ Done |
+| **Product Details** | Clickable 3-thumbnail image gallery, discounted Euro pricing, stock badges, customer reviews, related products | ✅ Done |
+| **Accounts & Orders** | User registration (`/register`), login verification (`/login`), user profile (`/profile`), and per-user order history (`/orders`) | ✅ Done |
+| **Shopping Cart & Checkout** | Per-user cart persistence, immutable state updates, `10X10` promo code (10% discount), validated checkout form, order confirmation | ✅ Done |
+| **TypeScript & Architecture** | `"strict": true`, zero `any`, `StorageService` generic class, `isValidCartItem` type guard, `Pick` utility type, `AsyncState<T>` | ✅ Done |
+| **Styling & Performance** | Tailwind CSS v4 `@theme` tokens, Dark/Light mode toggle, `React.lazy` route code splitting, `loading="lazy"`, `ErrorBoundary` | ✅ Done |
+
+---
+
+## Quality Checks
 
 - **TypeScript (`npm run typecheck`):** `0 errors`
 - **Linter (`npm run lint`):** `0 warnings, 0 errors`
-- **Production Build (`npm run build`):** Passed with `0 errors`
-
----
-
-## Error Boundary Fallback Demo
-
-Tested by throwing a test error inside a component — `ErrorBoundary.tsx` catches the crash and displays the fallback card instead of a blank screen:
-
-![ErrorBoundary fallback screenshot](<Screenshot 2026-11-06 172504.png>)
-
----
-
-## How I Used AI
-
-- I used **Gemini (in Antigravity)** as a tutor to help me break the project into small steps, understand how React Context (`AuthContext`, `CartContext`, `ThemeContext`) and `useEffect` work, and check my TypeScript types.
-
+- **Production Build (`npm run build`):** Passed (`0 errors`)

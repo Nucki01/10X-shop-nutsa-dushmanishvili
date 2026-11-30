@@ -2,8 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 
-// P1 — Login Page (/login) [CORE Step 5 + Registered Account Verification]
-// Styled with Velvety @theme tokens (font-serif, bg-velvety-green).
+// Login Page (/login)
 export function LoginPage() {
   const { login } = useAuth()
   const navigate = useNavigate()
@@ -32,13 +31,13 @@ export function LoginPage() {
     setPasswordError('')
     setAuthError('')
 
-    // 3. Validate Username (PRD P1.2: required)
+    // 3. Validate Username
     if (!username.trim()) {
       setUsernameError('Username is required')
       hasError = true
     }
 
-    // 4. Validate Password (PRD P1.2: required, min 6 characters)
+    // 4. Validate Password (min 6 characters)
     if (!password) {
       setPasswordError('Password is required')
       hasError = true
