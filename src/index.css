@@ -69,3 +69,32 @@ body {
 .font-serif {
   font-variant-numeric: lining-nums;
 }
+
+/* Smooth slide-up entrance and progress bar animations for CartToast */
+@keyframes toastSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toastProgress {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+
+.animate-toast-in {
+  animation: toastSlideUp 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-toast-bar {
+  animation: toastProgress 3.2s linear forwards;
+}
