@@ -12,6 +12,9 @@ const ProductPage = lazy(() =>
 const CartPage = lazy(() =>
   import('../pages/CartPage').then((m) => ({ default: m.CartPage }))
 )
+const WishlistPage = lazy(() =>
+  import('../pages/WishlistPage').then((m) => ({ default: m.WishlistPage }))
+)
 const LoginPage = lazy(() =>
   import('../pages/LoginPage').then((m) => ({ default: m.LoginPage }))
 )
@@ -46,6 +49,7 @@ export function AppRoutes() {
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
           <Route path="/products/:id" element={<ProductPage />} />
+          <Route path="/wishlist" element={<WishlistPage />} />
           <Route path="/cart" element={<CartPage />} />
           <Route
             path="/checkout"

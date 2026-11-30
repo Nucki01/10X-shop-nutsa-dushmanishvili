@@ -24,9 +24,10 @@
 - **User Authentication & Accounts (`/register`, `/login`, `/profile`, `/orders`)**:
   - Controlled registration and login forms with inline validation.
   - Protected `/profile` and `/orders` pages showing personal account statistics and past order history.
-- **Shopping Cart & Per-User Persistence (`/cart`, `/checkout`)**:
-  - Immutable cart operations (`addItem`, `removeItem`, `updateQuantity`, `clearCart`) and `10X10` promo code support (10% discount).
-  - Account-linked cart storage: signed-in users keep their saved cart across sessions, while logging out hides account items from guest visitors.
+- **Shopping Cart, Wishlist (`♥`) & Per-User Persistence (`/cart`, `/wishlist`, `/checkout`)**:
+  - Immutable cart operations (`addItem`, `removeItem`, `updateQuantity`, `clearCart`), floating bottom-right toast notifications (`CartToast`), and `10X10` promo code support (10% discount).
+  - Wishlist heart toggle (`♥ / ♡`) on every product card and product details page with a dedicated `/wishlist` page and live Header count badge.
+  - Account-linked cart & wishlist storage: signed-in users keep their saved cart and wishlist across sessions, while logging out hides account items from guest visitors.
 - **Dark & Light Mode + Error Recovery**:
   - Custom botanical forest-green Dark Mode and warm cream Light Mode powered by Tailwind CSS v4 `@theme` tokens.
   - Route-level code splitting (`React.lazy` + `<Suspense>`), custom 404 page, and an `ErrorBoundary` fallback UI.

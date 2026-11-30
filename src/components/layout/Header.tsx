@@ -3,10 +3,12 @@ import { Container } from '../ui/Container'
 import { useAuth } from '../../context/AuthContext'
 import { useCart } from '../../context/CartContext'
 import { useTheme } from '../../context/ThemeContext'
+import { useWishlist } from '../../context/WishlistContext'
 
 export function Header() {
   const { user, logout } = useAuth()
   const { totalItems } = useCart()
+  const { totalWishlist } = useWishlist()
   const { theme, toggleTheme } = useTheme()
   const navigate = useNavigate()
 
@@ -38,6 +40,24 @@ export function Header() {
             }
           >
             Catalog
+          </NavLink>
+
+          <NavLink
+            to="/wishlist"
+            className={({ isActive }) =>
+              `flex items-center gap-1.5 ${
+                isActive
+                  ? 'text-white underline underline-offset-4 font-semibold'
+                  : 'text-white/80 hover:text-white transition-colors'
+              }`
+            }
+          >
+            <span>♥ Wishlist</span>
+            {totalWishlist > 0 && (
+              <span className="bg-stone-100 text-stone-900 text-[11px] font-bold px-1.5 py-0.5 rounded-full leading-none">
+                {totalWishlist}
+              </span>
+            )}
           </NavLink>
 
           <NavLink

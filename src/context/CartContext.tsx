@@ -17,7 +17,7 @@ import {
 } from '../utils/storage'
 import { useAuth } from './AuthContext'
 
-// Shopping Cart Context with Promo Code & Per-User Cart Persistence
+// Shopping Cart Context with Promo Code, Per-User Cart Persistence & Toast Notifications
 interface CartContextType {
   items: CartItem[]
   totalItems: number
@@ -25,6 +25,8 @@ interface CartContextType {
   promoCode: string | null
   discountAmount: number
   finalPrice: number
+  toastMessage: string | null
+  dismissToast: () => void
   addItem: (product: Product, quantity?: number) => void
   removeItem: (productId: number) => void
   updateQuantity: (productId: number, quantity: number) => void
@@ -35,7 +37,6 @@ interface CartContextType {
 
 const CartContext = createContext<CartContextType | undefined>(undefined)
 
-// Merge guest items into a user's saved cart when a guest logs in
 function mergeCartLists(
   savedItems: CartItem[],
   guestItems: CartItem[]
@@ -63,7 +64,6 @@ function mergeCartLists(
   return merged
 }
 
-// Load initial cart based on whether a user is logged in on startup
 function loadInitialCart(username: string, isLoggedIn: boolean): CartItem[] {
   if (isLoggedIn && username) {
     return loadUserCart(username)
@@ -72,7 +72,6 @@ function loadInitialCart(username: string, isLoggedIn: boolean): CartItem[] {
   return Array.isArray(guestSaved) ? guestSaved.filter(isValidCartItem) : []
 }
 
-// Save cart items to the active storage bucket (signed-in user's account vs guest)
 function persistCartForActiveUser(username: string, nextItems: CartItem[]) {
   if (username) {
     saveUserCart(username, nextItems)
@@ -85,15 +84,35 @@ function persistCartForActiveUser(username: string, nextItems: CartItem[]) {
 
 export function CartProvider({ children }: { children: ReactNode }) {
   const { user } = useAuth()
-  const activeUsername = user.isLoggedIn ? user.username.trim().toLowerCase() : ''
+  const activeUsername = user.isLoggedIn
+    ? user.username.trim().toLowerCase()
+    : ''
 
   const [items, setItems] = useState<CartItem[]>(() =>
     loadInitialCart(user.username, user.isLoggedIn)
   )
   const [promoCode, setPromoCode] = useState<string | null>(null)
+  const [toastMessage, setToastMessage] = useState<string | null>(null)
 
-  // Track previous logged-in username to detect login / logout transitions
   const prevUsernameRef = useRef<string>(activeUsername)
+  const toastTimerRef = useRef<number | null>(null)
+
+  function showToast(message: string) {
+    if (toastTimerRef.current) {
+      window.clearTimeout(toastTimerRef.current)
+    }
+    setToastMessage(message)
+    toastTimerRef.current = window.setTimeout(() => {
+      setToastMessage(null)
+    }, 3200)
+  }
+
+  function dismissToast() {
+    if (toastTimerRef.current) {
+      window.clearTimeout(toastTimerRef.current)
+    }
+    setToastMessage(null)
+  }
 
   useEffect(() => {
     const prevUsername = prevUsernameRef.current
@@ -103,8 +122,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
     async function syncCartOnAuthChange() {
       await Promise.resolve()
       if (activeUsername) {
-        // User just logged in: restore their saved account cart (`shop_cart_user_<username>`)
-        // and merge any items they added as a guest right before logging in.
         const savedUserItems = loadUserCart(activeUsername)
         const guestRaw = StorageService.get<unknown[]>('shop_cart_guest', [])
         const guestItems =
@@ -118,8 +135,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
         StorageService.set<CartItem[]>('shop_cart', restoredItems)
         setItems(restoredItems)
       } else {
-        // User just logged out: keep their account cart untouched in `shop_cart_user_<username>`,
-        // and clear the visible guest cart so their items are hidden while logged out.
         StorageService.remove('shop_cart_guest')
         StorageService.set<CartItem[]>('shop_cart', [])
         setItems([])
@@ -130,7 +145,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
     void syncCartOnAuthChange()
   }, [activeUsername])
 
-  // 1. Add a product to the cart (using immutable state updates + immediate account save)
   function addItem(product: Product, quantity = 1) {
     setItems((prevItems) => {
       const existingItem = prevItems.find(
@@ -163,9 +177,10 @@ export function CartProvider({ children }: { children: ReactNode }) {
       persistCartForActiveUser(activeUsername, nextItems)
       return nextItems
     })
+
+    showToast(`Added "${product.title}" to cart`)
   }
 
-  // 2. Remove a product from the cart using .filter()
   function removeItem(productId: number) {
     setItems((prevItems) => {
       const nextItems = prevItems.filter((item) => item.productId !== productId)
@@ -174,7 +189,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
     })
   }
 
-  // 3. Change the quantity of a product (between 1 and stock) using .map()
   function updateQuantity(productId: number, quantity: number) {
     setItems((prevItems) => {
       const nextItems = prevItems.map((item) => {
@@ -187,7 +201,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
     })
   }
 
-  // 4. Apply promo code "10X10" (case-insensitive) for a 10% discount
   function applyPromoCode(code: string): boolean {
     if (code.trim().toUpperCase() === '10X10') {
       setPromoCode('10X10')
@@ -196,19 +209,16 @@ export function CartProvider({ children }: { children: ReactNode }) {
     return false
   }
 
-  // 5. Remove applied promo code
   function removePromoCode() {
     setPromoCode(null)
   }
 
-  // 6. Empty the entire cart (used on Cart page and after Checkout)
   function clearCart() {
     persistCartForActiveUser(activeUsername, [])
     setItems([])
     setPromoCode(null)
   }
 
-  // Calculate total number of items (for Header badge), subtotal, discount, and final price
   const totalItems = items.reduce((sum, item) => sum + item.quantity, 0)
   const totalPrice = items.reduce(
     (sum, item) =>
@@ -228,6 +238,8 @@ export function CartProvider({ children }: { children: ReactNode }) {
         promoCode,
         discountAmount,
         finalPrice,
+        toastMessage,
+        dismissToast,
         addItem,
         removeItem,
         updateQuantity,
@@ -241,7 +253,6 @@ export function CartProvider({ children }: { children: ReactNode }) {
   )
 }
 
-// Helper hook to use CartContext inside any component
 export function useCart() {
   const context = useContext(CartContext)
   if (!context) {

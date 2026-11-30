@@ -3,20 +3,21 @@ import { ErrorBoundary } from './components/ui/ErrorBoundary'
 import { AuthProvider } from './context/AuthContext'
 import { CartProvider } from './context/CartContext'
 import { ThemeProvider } from './context/ThemeContext'
+import { WishlistProvider } from './context/WishlistContext'
 import { AppRoutes } from './routes/AppRoutes'
 
-// Root App Component
-// Wraps the entire app inside ErrorBoundary, ThemeProvider, AuthProvider, CartProvider, and BrowserRouter.
 export function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider>
         <AuthProvider>
-          <CartProvider>
-            <BrowserRouter>
-              <AppRoutes />
-            </BrowserRouter>
-          </CartProvider>
+          <WishlistProvider>
+            <CartProvider>
+              <BrowserRouter>
+                <AppRoutes />
+              </BrowserRouter>
+            </CartProvider>
+          </WishlistProvider>
         </AuthProvider>
       </ThemeProvider>
     </ErrorBoundary>

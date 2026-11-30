@@ -2,9 +2,10 @@ import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import { Header } from './Header'
 import { Footer } from './Footer'
+import { CartToast } from '../ui/CartToast'
 import { Container } from '../ui/Container'
 
-// Shared application layout with automatic scroll-to-top on route change.
+// Shared application layout with automatic scroll-to-top on route change and cart toast notifications.
 export function Layout() {
   const { pathname } = useLocation()
 
@@ -20,6 +21,7 @@ export function Layout() {
           <Outlet />
         </Container>
       </main>
+      <CartToast />
       <Footer />
     </div>
   )
