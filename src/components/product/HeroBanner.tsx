@@ -29,7 +29,7 @@ export function HeroBanner() {
         {/* Featured Botanical Skincare Visual (aspect-4/3 keeps constant proportions across all screen sizes) */}
         <div className="flex justify-center">
           <img
-            src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+            src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=720&q=75&fm=webp"
             alt="Natural vegan skincare bottles and botanicals"
             width={600}
             height={450}

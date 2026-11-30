@@ -24,7 +24,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan and cruelty-free facial cleansing gel with panthenol, gentle on sensitive and easily irritated skin.',
     thumbnail:
-      'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80',
     ],
@@ -41,7 +41,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan and cruelty-free silicone-free shampoo with organic almond oil and plant-based argan oil for dry hair.',
     thumbnail:
-      'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=800&q=80',
     ],
@@ -58,7 +58,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan and cruelty-free plant-based shower gel with organic mint leaf and fresh lemon peel extract.',
     thumbnail:
-      'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80',
     ],
@@ -75,7 +75,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan, cruelty-free facial serum with 10% niacinamide and 1% zinc to smooth skin texture and strengthen the barrier.',
     thumbnail:
-      'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80',
     ],
@@ -92,7 +92,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free vegan soothing body lotion with 15% synthetic urea, shea butter, and vitamin E for very dry skin.',
     thumbnail:
-      'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=800&q=80',
     ],
@@ -109,7 +109,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Vegan, cruelty-free leave-in hair milk with organic hibiscus extract and plant-based coconut milk for soft curls.',
     thumbnail:
-      'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=800&q=80',
     ],
@@ -126,7 +126,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free vegan hydro day cream with thermal water and plant-based hyaluronic acid for 24-hour hydration.',
     thumbnail:
-      'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80',
     ],
@@ -143,7 +143,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan and cruelty-free 24-hour deodorant roll-on with organic aloe vera and 0% aluminum or alcohol.',
     thumbnail:
-      'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80',
     ],
@@ -160,7 +160,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan and cruelty-free smoothing conditioner with magnolia and lotus flower extract for natural shine.',
     thumbnail:
-      'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=800&q=80',
     ],
@@ -177,7 +177,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Certified vegan and cruelty-free organic face cream with wild rose oil and botanical shea butter for dry skin.',
     thumbnail:
-      'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=80',
     ],
@@ -194,7 +194,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free vegan daily hand cream with cold-pressed olive oil and botanical shea butter for soft, smooth hands.',
     thumbnail:
-      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80',
     ],
@@ -211,7 +211,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Certified vegan, cruelty-free organic hair mask with cold-pressed avocado oil and shea butter to repair split ends.',
     thumbnail:
-      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80',
     ],
@@ -230,7 +230,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan brightening serum with organic sea buckthorn and botanical vitamin C for radiant, even-toned skin.',
     thumbnail:
-      'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80',
     ],
@@ -247,7 +247,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free refreshing scalp serum with organic rosemary water and peppermint oil to support healthy hair roots.',
     thumbnail:
-      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80',
     ],
@@ -264,7 +264,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan soothing bath oil with organic French lavender and oat milk extract for deep evening relaxation.',
     thumbnail:
-      'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80',
     ],
@@ -281,7 +281,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Fragrance-free, 100% vegan barrier cream with plant-derived ceramides and squalane for dry, sensitive skin.',
     thumbnail:
-      'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80',
     ],
@@ -298,7 +298,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free exfoliating body scrub with fine Atlantic sea salt, green tea matcha, and organic jojoba oil.',
     thumbnail:
-      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80',
     ],
@@ -315,7 +315,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Certified vegan herbal shampoo with organic nettle leaf and lemon balm for fresh, lightweight volume.',
     thumbnail:
-      'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=800&q=80',
     ],
@@ -332,7 +332,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Alcohol-free vegan facial toner with chamomile flower extract and aloe vera to calm and hydrate after cleansing.',
     thumbnail:
-      'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80',
     ],
@@ -349,7 +349,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan and cruelty-free lip care made with organic calendula blossom, berry wax, and shea butter.',
     thumbnail:
-      'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80',
     ],
@@ -366,7 +366,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Plant-based phytokeratin heat protection mist that shields hair up to 220°C without animal ingredients.',
     thumbnail:
-      'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=800&q=80',
     ],
@@ -383,7 +383,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cooling vegan eye contour gel with organic green tea and cucumber water to reduce morning puffiness.',
     thumbnail:
-      'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=80',
     ],
@@ -400,7 +400,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Rich, 100% vegan whipped body butter with cold-pressed coconut oil and warm Madagascar vanilla extract.',
     thumbnail:
-      'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=800&q=80',
     ],
@@ -417,7 +417,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Lightweight, cruelty-free hair oil blend with Moroccan argan and macadamia nut oil to tame frizz and add shine.',
     thumbnail:
-      'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=800&q=80',
     ],
@@ -436,7 +436,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Refreshing vegan facial mist with Damascus rosewater and plant-based hyaluronic acid for instant mid-day hydration.',
     thumbnail:
-      'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80',
     ],
@@ -453,7 +453,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan weightless conditioner with organic bamboo shoot and rice protein for fine, flat hair.',
     thumbnail:
-      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80',
     ],
@@ -470,7 +470,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free cooling foot cream with Australian tea tree oil, menthol, and plant-based glycerin.',
     thumbnail:
-      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80',
     ],
@@ -487,7 +487,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Gentle plant-based retinol alternative night cream with vegan bakuchiol and organic olive squalane.',
     thumbnail:
-      'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=80',
     ],
@@ -504,7 +504,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Certified vegan nourishing body oil with cold-pressed pomegranate seed oil and sweet almond oil.',
     thumbnail:
-      'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80',
     ],
@@ -521,7 +521,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan gentle dry shampoo with soothing oat milk powder that refreshes roots without white residue.',
     thumbnail:
-      'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=800&q=80',
     ],
@@ -538,7 +538,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free leave-on BHA liquid exfoliant with 2% salicylic acid and green tea extract to unclog pores.',
     thumbnail:
-      'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80',
     ],
@@ -555,7 +555,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Soap-free, 100% vegan liquid hand wash with skin-neutral pH 5.5 and provitamin B5 for frequent handwashing.',
     thumbnail:
-      'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=800&q=80',
     ],
@@ -572,7 +572,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Certified vegan hair and scalp mask with organic hemp seed oil and chamomile to relieve dryness.',
     thumbnail:
-      'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=800&q=80',
     ],
@@ -589,7 +589,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Reef-safe, 100% vegan daily facial sunscreen SPF 50+ with lightweight non-greasy finish and vitamin E.',
     thumbnail:
-      'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80',
     ],
@@ -606,7 +606,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       '100% vegan botanical deodorant spray with organic sage leaf extract and uplifting orange blossom water.',
     thumbnail:
-      'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=800&q=80',
     ],
@@ -623,7 +623,7 @@ export const DM_PRODUCTS: Product[] = [
     description:
       'Cruelty-free vegan curl defining cream with chia seed extract and raspberry seed oil for bouncy, frizz-free curls.',
     thumbnail:
-      'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=400&q=75&fm=webp',
     images: [
       'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=800&q=80',
     ],
