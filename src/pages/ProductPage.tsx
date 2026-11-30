@@ -200,7 +200,7 @@ export function ProductPage() {
             </span>
             {product.discountPercentage >= 1 && (
               <>
-                <span className="text-sm text-stone-400 line-through">
+                <span className="text-sm text-stone-600 line-through">
                   {formatPrice(product.price)}
                 </span>
                 <span className="bg-velvety-green text-white text-xs font-semibold px-2 py-0.5">

@@ -172,7 +172,7 @@ export function CatalogPage() {
         id="catalog-products"
         className="text-center max-w-xl mx-auto space-y-2 pt-2 scroll-mt-24"
       >
-        <p className="text-xs uppercase tracking-widest text-velvety-sage">
+        <p className="text-xs uppercase tracking-widest text-velvety-green font-medium">
           Our featured products
         </p>
         <h2 className="font-serif text-3xl sm:text-4xl text-velvety-ink">
@@ -248,7 +248,7 @@ export function CatalogPage() {
               totalPages={totalPages}
               onChange={handlePageChange}
             />
-            <p className="text-xs text-stone-500">
+            <p className="text-xs text-stone-600">
               Showing {startIndex + 1}–
               {Math.min(startIndex + ITEMS_PER_PAGE, sortedProducts.length)} of{' '}
               {sortedProducts.length} products

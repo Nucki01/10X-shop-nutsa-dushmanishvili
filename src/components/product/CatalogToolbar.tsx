@@ -38,7 +38,7 @@ export function CatalogToolbar({
       </div>
 
       <div className="flex flex-wrap items-center justify-between sm:justify-end gap-4">
-        <span className="text-xs uppercase tracking-wider text-stone-500">
+        <span className="text-xs uppercase tracking-wider text-stone-600">
           Showing {resultCount} {resultCount === 1 ? 'product' : 'products'}
         </span>
 

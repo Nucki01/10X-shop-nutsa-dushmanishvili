@@ -68,12 +68,12 @@ export function ProductCard({ product }: ProductCardProps) {
         </div>
 
         <div className="space-y-1 pt-1">
-          <div className="flex items-center justify-between text-[11px] uppercase tracking-wider text-stone-500">
+          <div className="flex items-center justify-between text-[11px] uppercase tracking-wider text-stone-600">
             <span>
               {product.brand ? `${product.brand} · ` : ''}
               {product.category}
             </span>
-            <span className="text-velvety-sage font-semibold">
+            <span className="text-velvety-green font-semibold">
               ★ {product.rating.toFixed(1)}
             </span>
           </div>
@@ -98,7 +98,7 @@ export function ProductCard({ product }: ProductCardProps) {
             {formatPrice(finalUnitPrice)}
           </span>
           {hasDiscount && (
-            <span className="text-[11px] text-stone-400 line-through">
+            <span className="text-[11px] text-stone-600 line-through">
               {formatPrice(product.price)}
             </span>
           )}
