@@ -1,5 +1,6 @@
 import type { CartItem } from '../types/cart'
 import type { Order } from '../types/order'
+import type { Product } from '../types/product'
 import type { RegisteredUser } from '../types/user'
 
 // Generic localStorage service with JSON parsing and error safety.
@@ -89,6 +90,19 @@ export function loadUserCart(username: string): CartItem[] {
 
 export function saveUserCart(username: string, items: CartItem[]): void {
   StorageService.set<CartItem[]>(getUserCartKey(username), items)
+}
+
+export function getUserWishlistKey(username: string): string {
+  return `shop_wishlist_user_${username.trim().toLowerCase()}`
+}
+
+export function loadUserWishlist(username: string): Product[] {
+  const raw = StorageService.get<Product[]>(getUserWishlistKey(username), [])
+  return Array.isArray(raw) ? raw : []
+}
+
+export function saveUserWishlist(username: string, items: Product[]): void {
+  StorageService.set<Product[]>(getUserWishlistKey(username), items)
 }
 
 const ORDERS_STORAGE_KEY = 'shop_orders'

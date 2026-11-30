@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { ProductReviews } from '../components/product/ProductReviews'
 import { RelatedProducts } from '../components/product/RelatedProducts'
 import { useCart } from '../context/CartContext'
+import { useWishlist } from '../context/WishlistContext'
 import type { Product } from '../types/product'
 import { fetchProductById } from '../utils/api'
 import { discountedPrice, formatPrice } from '../utils/format'
@@ -18,6 +19,7 @@ const BOTANICAL_GALLERY_EXTRAS = [
 export function ProductPage() {
   const { id } = useParams<{ id: string }>()
   const { addItem } = useCart()
+  const { isInWishlist, toggleWishlist } = useWishlist()
 
   // API state for single product
   const [product, setProduct] = useState<Product | null>(null)
@@ -244,6 +246,32 @@ export function ProductPage() {
               className="bg-velvety-green hover:bg-velvety-sage disabled:bg-stone-300 text-white text-xs uppercase tracking-wider font-medium px-6 py-3 cursor-pointer transition-colors"
             >
               Add to cart
+            </button>
+
+            <button
+              type="button"
+              onClick={() => toggleWishlist(product)}
+              className="border border-stone-300 hover:bg-velvety-mist text-velvety-ink text-xs uppercase tracking-wider font-medium px-4 py-3 flex items-center gap-2 cursor-pointer transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                strokeWidth={1.8}
+                stroke="currentColor"
+                fill={isInWishlist(product.id) ? 'currentColor' : 'none'}
+                className={`w-4 h-4 transition-colors ${
+                  isInWishlist(product.id)
+                    ? 'text-velvety-green'
+                    : 'text-stone-500'
+                }`}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z"
+                />
+              </svg>
+              <span>{isInWishlist(product.id) ? 'Saved' : 'Wishlist'}</span>
             </button>
           </div>
 
