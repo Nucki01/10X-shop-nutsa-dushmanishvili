@@ -31,6 +31,9 @@ export function HeroBanner() {
           <img
             src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
             alt="Natural vegan skincare bottles and botanicals"
+            width={600}
+            height={450}
+            fetchPriority="high"
             className="w-full max-w-md aspect-4/3 object-cover object-center rounded-xs border border-white/20"
           />
         </div>
